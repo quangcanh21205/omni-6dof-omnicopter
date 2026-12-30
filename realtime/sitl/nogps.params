@@ -1,0 +1,4 @@
+# SITL indoor test: no GNSS -> no horizontal position/velocity
+param set-default SYS_HAS_GPS 0
+param set-default EKF2_GPS_CTRL 0
+param set-default SIM_GPS_USED 0

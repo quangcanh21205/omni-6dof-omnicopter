@@ -1,0 +1,12 @@
+MEX {
+	global:
+		mexFunction;
+		mexfilerequiredapiversion;
+		emlrtMexFcnProperties;
+		omni_ctrl_codegen;
+		omni_ctrl_codegen_initialize;
+		omni_ctrl_codegen_terminate;
+		omni_ctrl_codegen_atexit;
+	local:
+		*;
+};

@@ -1,0 +1,27 @@
+HW arch: MICOAIR_H743_V2
+PX4 git-hash: 4817c0618a1286846116e90c6eb8919efaa013cf
+PX4 version: 1.15.2 0 (17760768)
+PX4 git-branch: micoair-v1.15.2
+OS: NuttX
+OS version: Release 11.0.0 (184549631)
+OS git-hash: 5d74bc138955e6f010a38e0f87f34e9a9019aecc
+Build datetime: Dec 21 2024 17:29:09
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 10.2.1 20201103 (release)
+PX4GUID: 000600000000323339343434510b002b0036
+MCU: STM32H7[4|5]xxx, rev. V
+ERROR [param] importing failed (-1)
+ERROR [init] param import failed
+INFO  [parameters] summary: 0/1814 (used/total)
+INFO  [parameters] storage array: 0/1814 elements (256 bytes total)
+INFO  [parameters] storage array (custom defaults): 0/1814 elements (256 bytes total)
+INFO  [parameters] auto save: on
+param: export: 0 events, 0us elapsed, 0.00us avg, min 0us max 0us 0.000us rms
+param: find: 0 events
+param: get: 0 events
+param: set: 0 events, 0us elapsed, 0.00us avg, min 0us max 0us 0.000us rms
+dmesg [30:100]
+INFO  [param] selected parameter backup file /fs/microsd/parameters_backup.bson
+Board architecture defaults: /etc/init.d/rc.board_arch_defaults
+Board defaults: /etc/init.d/rc.board_defaults

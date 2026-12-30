@@ -1,0 +1,8 @@
+# Omni 6-DoF (Documents/Omni/realtime): USB = uXRCE-DDS for the ROS 2 laptop node.
+# MAVLink/QGC on USB is OFF while this file exists. Delete /fs/microsd/etc/extras.txt
+# (SD card reader, or QGC over TELEM) to get MAVLink on USB back.
+# Order matters: create the USB serial device (sercon) ourselves, because stopping the
+# autostart before it ran would leave no /dev/ttyACM0. The client retries until the host opens the port.
+cdcacm_autostart stop
+sercon
+uxrce_dds_client start -t serial -d /dev/ttyACM0 -b 921600

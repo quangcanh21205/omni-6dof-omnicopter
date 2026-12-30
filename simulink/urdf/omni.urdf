@@ -1,0 +1,1973 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="omni_36">
+  <!-- FLU: +X toward M2-M3, +Y toward M1-M2. Geometry preview only. Inertials are placeholders. -->
+  <material name="carbon">
+    <color rgba="0.1254901961 0.1803921569 0.2549019608 1" />
+  </material>
+  <material name="rail">
+    <color rgba="0.2705882353 0.3450980392 0.4431372549 1" />
+  </material>
+  <material name="clamp">
+    <color rgba="0.5764705882 0.6470588235 0.7254901961 1" />
+  </material>
+  <material name="white">
+    <color rgba="0.8980392157 0.9215686275 0.9450980392 1" />
+  </material>
+  <material name="bell">
+    <color rgba="0.7411764706 0.1254901961 0.2196078431 1" />
+  </material>
+  <material name="blade">
+    <color rgba="0.2156862745 0.2862745098 0.3803921569 1" />
+  </material>
+  <material name="upper">
+    <color rgba="0 0.7333333333 0.6549019608 1" />
+  </material>
+  <material name="lower">
+    <color rgba="0.9882352941 0.5921568627 0.1607843137 1" />
+  </material>
+  <material name="metal">
+    <color rgba="0.6823529412 0.7411764706 0.8 1" />
+  </material>
+  <material name="copper">
+    <color rgba="0.8 0.4666666667 0.1568627451 1" />
+  </material>
+  <material name="pcb">
+    <color rgba="0 0.3960784314 0.3333333333 1" />
+  </material>
+  <material name="led">
+    <color rgba="0.5137254902 0.937254902 0.2745098039 1" />
+  </material>
+  <material name="blue">
+    <color rgba="0.0862745098 0.3921568627 0.6666666667 1" />
+  </material>
+  <link name="base_link" />
+  <link name="frame_link">
+    <inertial>
+      <mass value="1.08" />
+      <inertia ixx="0.017" iyy="0.017" izz="0.019" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.084 0.094 0.03" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.084 0.094 0.03" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 -0.017" rpy="0 0 0" />
+      <geometry>
+        <box size="0.089 0.099 0.004" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.017" rpy="0 0 0" />
+      <geometry>
+        <box size="0.089 0.099 0.004" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.025" rpy="0 0 0" />
+      <geometry>
+        <box size="0.05 0.06 0.012" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <visual>
+      <origin xyz="0.005 0.0925 0" rpy="0 1.570796327 1.570796327" />
+      <geometry>
+        <cylinder radius="0.002" length="0.09300000000000001" />
+      </geometry>
+      <material name="bell" />
+    </visual>
+    <visual>
+      <origin xyz="-0.005 0.0925 0" rpy="0 1.570796327 1.570796327" />
+      <geometry>
+        <cylinder radius="0.002" length="0.09300000000000001" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0.124 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.016 0.022 0.009" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.173 -0.173 -0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <collision>
+      <origin xyz="-0.173 -0.173 -0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 -0.173 -0.173" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <collision>
+      <origin xyz="0 -0.173 -0.173" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.173 0 -0.173" rpy="0 1.570796327 1.570796327" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <collision>
+      <origin xyz="-0.173 0 -0.173" rpy="0 1.570796327 1.570796327" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.173 -0.173 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <collision>
+      <origin xyz="-0.173 -0.173 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.173 -0.173 0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <collision>
+      <origin xyz="-0.173 -0.173 0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 -0.173 0.173" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <collision>
+      <origin xyz="0 -0.173 0.173" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.173 0 0.173" rpy="0 1.570796327 1.570796327" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <collision>
+      <origin xyz="-0.173 0 0.173" rpy="0 1.570796327 1.570796327" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.173 0.173 -0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <collision>
+      <origin xyz="-0.173 0.173 -0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0.173 -0.173" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <collision>
+      <origin xyz="0 0.173 -0.173" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.173 0.173 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <collision>
+      <origin xyz="-0.173 0.173 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.173 0.173 0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <collision>
+      <origin xyz="-0.173 0.173 0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0.173 0.173" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <collision>
+      <origin xyz="0 0.173 0.173" rpy="0 1.570796327 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.173 -0.173 -0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <collision>
+      <origin xyz="0.173 -0.173 -0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.173 0 -0.173" rpy="0 1.570796327 1.570796327" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <collision>
+      <origin xyz="0.173 0 -0.173" rpy="0 1.570796327 1.570796327" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.173 -0.173 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <collision>
+      <origin xyz="0.173 -0.173 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.173 -0.173 0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <collision>
+      <origin xyz="0.173 -0.173 0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.173 0 0.173" rpy="0 1.570796327 1.570796327" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <collision>
+      <origin xyz="0.173 0 0.173" rpy="0 1.570796327 1.570796327" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.173 0.173 -0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <collision>
+      <origin xyz="0.173 0.173 -0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.173 0.173 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+      <material name="rail" />
+    </visual>
+    <collision>
+      <origin xyz="0.173 0.173 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0012" length="0.346" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.173 0.173 0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <collision>
+      <origin xyz="0.173 0.173 0.173" rpy="0 0 0" />
+      <geometry>
+        <box size="0.014 0.014 0.014" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.166 0.166 0.166" rpy="0 0 0" />
+      <geometry>
+        <box size="0.008 0.008 0.008" />
+      </geometry>
+      <material name="led" />
+    </visual>
+    <visual>
+      <origin xyz="-0.06474520013 0.06030287439 0.05737706571" rpy="0 1.007577692 2.401937046" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16248816994309742" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="-0.06474520013 0.06030287439 0.05737706571" rpy="0 1.007577692 2.401937046" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16248816994309742" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.1442452001 0.1398028744 0.1368770657" rpy="0 0.8824928278 2.284610995" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.11373221260245402" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="-0.1442452001 0.1398028744 0.1368770657" rpy="0 0.8824928278 2.284610995" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.11373221260245402" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.06131388369 0.05687155871 0.06423969309" rpy="0 0.9041170372 0.7361802712" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16248816446144634" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="0.06131388369 0.05687155871 0.06423969309" rpy="0 0.9041170372 0.7361802712" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16248816446144634" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.1408138837 0.1363715587 0.1437396931" rpy="0 1.030316631 0.8498637303" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.11373221804174004" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="0.1408138837 0.1363715587 0.1437396931" rpy="0 1.030316631 0.8498637303" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.11373221804174004" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.05708601622 -0.06152834196 0.06445415064" rpy="0 0.9043471931 -0.8343834683" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16322952429118412" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="0.05708601622 -0.06152834196 0.06445415064" rpy="0 0.9043471931 -0.8343834683" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16322952429118412" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.1365860162 -0.141028342 0.1439541506" rpy="0 1.030815049 -0.7205293863" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.112992504132173" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="0.1365860162 -0.141028342 0.1439541506" rpy="0 1.030815049 -0.7205293863" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.112992504132173" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.06030287439 -0.06474520013 0.05737706571" rpy="0 1.007577692 -2.310451934" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16248816994309742" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="-0.06030287439 -0.06474520013 0.05737706571" rpy="0 1.007577692 -2.310451934" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16248816994309742" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.1398028744 -0.1442452001 0.1368770657" rpy="0 0.8824928278 -2.427777986" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.11373221260245402" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="-0.1398028744 -0.1442452001 0.1368770657" rpy="0 0.8824928278 -2.427777986" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.11373221260245402" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.06474520013 0.06030287439 -0.05737706571" rpy="0 2.134014962 2.401937046" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16248816994309742" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="-0.06474520013 0.06030287439 -0.05737706571" rpy="0 2.134014962 2.401937046" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16248816994309742" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.1442452001 0.1398028744 -0.1368770657" rpy="0 2.259099826 2.284610995" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.11373221260245402" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="-0.1442452001 0.1398028744 -0.1368770657" rpy="0 2.259099826 2.284610995" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.11373221260245402" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.06131388369 0.05687155871 -0.06423969309" rpy="0 2.237475616 0.7361802712" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16248816446144634" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="0.06131388369 0.05687155871 -0.06423969309" rpy="0 2.237475616 0.7361802712" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16248816446144634" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.1408138837 0.1363715587 -0.1437396931" rpy="0 2.111276022 0.8498637303" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.11373221804174004" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="0.1408138837 0.1363715587 -0.1437396931" rpy="0 2.111276022 0.8498637303" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.11373221804174004" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.05708601622 -0.06152834196 -0.06445415064" rpy="0 2.237245461 -0.8343834683" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16322952429118412" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="0.05708601622 -0.06152834196 -0.06445415064" rpy="0 2.237245461 -0.8343834683" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16322952429118412" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.1365860162 -0.141028342 -0.1439541506" rpy="0 2.110777605 -0.7205293863" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.112992504132173" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="0.1365860162 -0.141028342 -0.1439541506" rpy="0 2.110777605 -0.7205293863" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.112992504132173" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.06030287439 -0.06474520013 -0.05737706571" rpy="0 2.134014962 -2.310451934" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16248816994309742" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="-0.06030287439 -0.06474520013 -0.05737706571" rpy="0 2.134014962 -2.310451934" />
+      <geometry>
+        <cylinder radius="0.0039" length="0.16248816994309742" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.1398028744 -0.1442452001 -0.1368770657" rpy="0 2.259099826 -2.427777986" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.11373221260245402" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <collision>
+      <origin xyz="-0.1398028744 -0.1442452001 -0.1368770657" rpy="0 2.259099826 -2.427777986" />
+      <geometry>
+        <cylinder radius="0.0032" length="0.11373221260245402" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="frame_fixed" type="fixed">
+    <parent link="base_link" />
+    <child link="frame_link" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="imu_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.045 0.003" />
+      </geometry>
+      <material name="pcb" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.0025" rpy="0 0 0.7854" />
+      <geometry>
+        <box size="0.019 0.019 0.002" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0.015 0.015 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.004 0.004 0.003" />
+      </geometry>
+      <material name="led" />
+    </visual>
+  </link>
+  <joint name="imu_fixed" type="fixed">
+    <parent link="frame_link" />
+    <child link="imu_link" />
+    <origin xyz="0 0 0.022" rpy="0 0 0" />
+  </joint>
+  <!-- M1 | position [m] -0.1078312164 0.1078312164 0.1078312164 | local +Z in FLU 0.7294460869 0.1167111979 0.6740080879 -->
+  <link name="motor_1">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="1.1e-06" iyy="1.1e-06" izz="1.25e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.0105" rpy="0 0 0" />
+      <geometry>
+        <box size="0.021 0.017 0.008" />
+      </geometry>
+      <material name="clamp" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0055" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0038" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.001" />
+      </geometry>
+      <material name="copper" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+      <material name="bell" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.005" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0105" length="0.001" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.007" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.004" length="0.004" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+  </link>
+  <joint name="mount_1" type="fixed">
+    <parent link="frame_link" />
+    <child link="motor_1" />
+    <origin xyz="-0.1078312164 0.1078312164 0.1078312164" rpy="0 0.8311751856 0.1586550269" />
+  </joint>
+  <link name="rotor_1">
+    <inertial>
+      <mass value="0.005" />
+      <inertia ixx="3.5e-06" iyy="3.5e-06" izz="6.8e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.006" length="0.004" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.003" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.003" length="0.003" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+    <visual>
+      <origin xyz="0.01071033035 0.002507752759 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.03407832383 0.007979213324 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.05355165173 0.01253876379 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.0589068169 0.01379264017 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+    <visual>
+      <origin xyz="-0.007526942768 0.008021541782 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.02394936335 0.02552308749 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.03763471384 0.04010770891 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.04139818522 0.0441184798 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+    <visual>
+      <origin xyz="-0.003183387577 -0.01052929454 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01012896047 -0.03350230081 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01591693788 -0.05264647271 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01750863167 -0.05791111998 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+  </link>
+  <joint name="rotor_1_joint" type="continuous">
+    <parent link="motor_1" />
+    <child link="rotor_1" />
+    <origin xyz="0 0 0.0105" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <!-- M2 | position [m] 0.1078312164 0.1078312164 0.1078312164 | local +Z in FLU -0.07586200366 0.7702951372 -0.6331590306 -->
+  <link name="motor_2">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="1.1e-06" iyy="1.1e-06" izz="1.25e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.0105" rpy="0 0 0" />
+      <geometry>
+        <box size="0.021 0.017 0.008" />
+      </geometry>
+      <material name="clamp" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0055" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0038" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.001" />
+      </geometry>
+      <material name="copper" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+      <material name="bell" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.005" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0105" length="0.001" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.007" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.004" length="0.004" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+  </link>
+  <joint name="mount_2" type="fixed">
+    <parent link="frame_link" />
+    <child link="motor_2" />
+    <origin xyz="0.1078312164 0.1078312164 0.1078312164" rpy="0 2.25642408 1.668964096" />
+  </joint>
+  <link name="rotor_2">
+    <inertial>
+      <mass value="0.005" />
+      <inertia ixx="3.5e-06" iyy="3.5e-06" izz="6.8e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.006" length="0.004" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.003" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.003" length="0.003" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+    <visual>
+      <origin xyz="0.01071033035 0.002507752759 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.03407832383 0.007979213324 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.05355165173 0.01253876379 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.0589068169 0.01379264017 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+    <visual>
+      <origin xyz="-0.007526942768 0.008021541782 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.02394936335 0.02552308749 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.03763471384 0.04010770891 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.04139818522 0.0441184798 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+    <visual>
+      <origin xyz="-0.003183387577 -0.01052929454 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01012896047 -0.03350230081 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01591693788 -0.05264647271 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01750863167 -0.05791111998 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+  </link>
+  <joint name="rotor_2_joint" type="continuous">
+    <parent link="motor_2" />
+    <child link="rotor_2" />
+    <origin xyz="0 0 0.0105" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <!-- M3 | position [m] 0.1078312164 -0.1078312164 0.1078312164 | local +Z in FLU 0.7294460869 0.1167111979 -0.6740080879 -->
+  <link name="motor_3">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="1.1e-06" iyy="1.1e-06" izz="1.25e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.0105" rpy="0 0 0" />
+      <geometry>
+        <box size="0.021 0.017 0.008" />
+      </geometry>
+      <material name="clamp" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0055" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0038" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.001" />
+      </geometry>
+      <material name="copper" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+      <material name="bell" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.005" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0105" length="0.001" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.007" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.004" length="0.004" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+  </link>
+  <joint name="mount_3" type="fixed">
+    <parent link="frame_link" />
+    <child link="motor_3" />
+    <origin xyz="0.1078312164 -0.1078312164 0.1078312164" rpy="0 2.310417468 0.1586550269" />
+  </joint>
+  <link name="rotor_3">
+    <inertial>
+      <mass value="0.005" />
+      <inertia ixx="3.5e-06" iyy="3.5e-06" izz="6.8e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.006" length="0.004" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.003" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.003" length="0.003" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+    <visual>
+      <origin xyz="0.01071033035 0.002507752759 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.03407832383 0.007979213324 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.05355165173 0.01253876379 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.0589068169 0.01379264017 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+    <visual>
+      <origin xyz="-0.007526942768 0.008021541782 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.02394936335 0.02552308749 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.03763471384 0.04010770891 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.04139818522 0.0441184798 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+    <visual>
+      <origin xyz="-0.003183387577 -0.01052929454 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01012896047 -0.03350230081 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01591693788 -0.05264647271 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01750863167 -0.05791111998 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+  </link>
+  <joint name="rotor_3_joint" type="continuous">
+    <parent link="motor_3" />
+    <child link="rotor_3" />
+    <origin xyz="0 0 0.0105" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <!-- M4 | position [m] -0.1078312164 -0.1078312164 0.1078312164 | local +Z in FLU -0.1167111979 0.7294460869 0.6740080879 -->
+  <link name="motor_4">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="1.1e-06" iyy="1.1e-06" izz="1.25e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.0105" rpy="0 0 0" />
+      <geometry>
+        <box size="0.021 0.017 0.008" />
+      </geometry>
+      <material name="clamp" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0055" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0038" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.001" />
+      </geometry>
+      <material name="copper" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+      <material name="bell" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.005" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0105" length="0.001" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.007" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.004" length="0.004" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+  </link>
+  <joint name="mount_4" type="fixed">
+    <parent link="frame_link" />
+    <child link="motor_4" />
+    <origin xyz="-0.1078312164 -0.1078312164 0.1078312164" rpy="0 0.8311751856 1.729451354" />
+  </joint>
+  <link name="rotor_4">
+    <inertial>
+      <mass value="0.005" />
+      <inertia ixx="3.5e-06" iyy="3.5e-06" izz="6.8e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.006" length="0.004" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.003" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.003" length="0.003" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+    <visual>
+      <origin xyz="0.01071033035 0.002507752759 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.03407832383 0.007979213324 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.05355165173 0.01253876379 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.0589068169 0.01379264017 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+    <visual>
+      <origin xyz="-0.007526942768 0.008021541782 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.02394936335 0.02552308749 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.03763471384 0.04010770891 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.04139818522 0.0441184798 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+    <visual>
+      <origin xyz="-0.003183387577 -0.01052929454 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01012896047 -0.03350230081 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01591693788 -0.05264647271 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01750863167 -0.05791111998 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="upper" />
+    </visual>
+  </link>
+  <joint name="rotor_4_joint" type="continuous">
+    <parent link="motor_4" />
+    <child link="rotor_4" />
+    <origin xyz="0 0 0.0105" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <!-- M5 | position [m] -0.1078312164 0.1078312164 -0.1078312164 | local +Z in FLU 0.7294460869 0.1167111979 -0.6740080879 -->
+  <link name="motor_5">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="1.1e-06" iyy="1.1e-06" izz="1.25e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.0105" rpy="0 0 0" />
+      <geometry>
+        <box size="0.021 0.017 0.008" />
+      </geometry>
+      <material name="clamp" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0055" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0038" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.001" />
+      </geometry>
+      <material name="copper" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+      <material name="bell" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.005" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0105" length="0.001" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.007" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.004" length="0.004" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+  </link>
+  <joint name="mount_5" type="fixed">
+    <parent link="frame_link" />
+    <child link="motor_5" />
+    <origin xyz="-0.1078312164 0.1078312164 -0.1078312164" rpy="0 2.310417468 0.1586550269" />
+  </joint>
+  <link name="rotor_5">
+    <inertial>
+      <mass value="0.005" />
+      <inertia ixx="3.5e-06" iyy="3.5e-06" izz="6.8e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.006" length="0.004" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.003" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.003" length="0.003" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+    <visual>
+      <origin xyz="0.01071033035 0.002507752759 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.03407832383 0.007979213324 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.05355165173 0.01253876379 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.0589068169 0.01379264017 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+    <visual>
+      <origin xyz="-0.007526942768 0.008021541782 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.02394936335 0.02552308749 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.03763471384 0.04010770891 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.04139818522 0.0441184798 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+    <visual>
+      <origin xyz="-0.003183387577 -0.01052929454 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01012896047 -0.03350230081 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01591693788 -0.05264647271 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01750863167 -0.05791111998 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+  </link>
+  <joint name="rotor_5_joint" type="continuous">
+    <parent link="motor_5" />
+    <child link="rotor_5" />
+    <origin xyz="0 0 0.0105" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <!-- M6 | position [m] 0.1078312164 0.1078312164 -0.1078312164 | local +Z in FLU -0.07586200366 0.7702951372 0.6331590306 -->
+  <link name="motor_6">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="1.1e-06" iyy="1.1e-06" izz="1.25e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.0105" rpy="0 0 0" />
+      <geometry>
+        <box size="0.021 0.017 0.008" />
+      </geometry>
+      <material name="clamp" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0055" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0038" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.001" />
+      </geometry>
+      <material name="copper" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+      <material name="bell" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.005" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0105" length="0.001" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.007" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.004" length="0.004" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+  </link>
+  <joint name="mount_6" type="fixed">
+    <parent link="frame_link" />
+    <child link="motor_6" />
+    <origin xyz="0.1078312164 0.1078312164 -0.1078312164" rpy="0 0.885168574 1.668964096" />
+  </joint>
+  <link name="rotor_6">
+    <inertial>
+      <mass value="0.005" />
+      <inertia ixx="3.5e-06" iyy="3.5e-06" izz="6.8e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.006" length="0.004" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.003" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.003" length="0.003" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+    <visual>
+      <origin xyz="0.01071033035 0.002507752759 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.03407832383 0.007979213324 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.05355165173 0.01253876379 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.0589068169 0.01379264017 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+    <visual>
+      <origin xyz="-0.007526942768 0.008021541782 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.02394936335 0.02552308749 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.03763471384 0.04010770891 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.04139818522 0.0441184798 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+    <visual>
+      <origin xyz="-0.003183387577 -0.01052929454 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01012896047 -0.03350230081 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01591693788 -0.05264647271 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01750863167 -0.05791111998 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+  </link>
+  <joint name="rotor_6_joint" type="continuous">
+    <parent link="motor_6" />
+    <child link="rotor_6" />
+    <origin xyz="0 0 0.0105" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <!-- M7 | position [m] 0.1078312164 -0.1078312164 -0.1078312164 | local +Z in FLU 0.7294460869 0.1167111979 0.6740080879 -->
+  <link name="motor_7">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="1.1e-06" iyy="1.1e-06" izz="1.25e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.0105" rpy="0 0 0" />
+      <geometry>
+        <box size="0.021 0.017 0.008" />
+      </geometry>
+      <material name="clamp" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0055" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0038" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.001" />
+      </geometry>
+      <material name="copper" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+      <material name="bell" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.005" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0105" length="0.001" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.007" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.004" length="0.004" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+  </link>
+  <joint name="mount_7" type="fixed">
+    <parent link="frame_link" />
+    <child link="motor_7" />
+    <origin xyz="0.1078312164 -0.1078312164 -0.1078312164" rpy="0 0.8311751856 0.1586550269" />
+  </joint>
+  <link name="rotor_7">
+    <inertial>
+      <mass value="0.005" />
+      <inertia ixx="3.5e-06" iyy="3.5e-06" izz="6.8e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.006" length="0.004" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.003" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.003" length="0.003" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+    <visual>
+      <origin xyz="0.01071033035 0.002507752759 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.03407832383 0.007979213324 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.05355165173 0.01253876379 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.0589068169 0.01379264017 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+    <visual>
+      <origin xyz="-0.007526942768 0.008021541782 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.02394936335 0.02552308749 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.03763471384 0.04010770891 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.04139818522 0.0441184798 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+    <visual>
+      <origin xyz="-0.003183387577 -0.01052929454 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01012896047 -0.03350230081 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01591693788 -0.05264647271 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01750863167 -0.05791111998 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+  </link>
+  <joint name="rotor_7_joint" type="continuous">
+    <parent link="motor_7" />
+    <child link="rotor_7" />
+    <origin xyz="0 0 0.0105" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <!-- M8 | position [m] -0.1078312164 -0.1078312164 -0.1078312164 | local +Z in FLU -0.1167111979 0.7294460869 -0.6740080879 -->
+  <link name="motor_8">
+    <inertial>
+      <mass value="0.01" />
+      <inertia ixx="1.1e-06" iyy="1.1e-06" izz="1.25e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.0105" rpy="0 0 0" />
+      <geometry>
+        <box size="0.021 0.017 0.008" />
+      </geometry>
+      <material name="clamp" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0055" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.003" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0038" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.01" length="0.001" />
+      </geometry>
+      <material name="copper" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+      <material name="bell" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0113" length="0.009" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.005" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0105" length="0.001" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.007" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.004" length="0.004" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+  </link>
+  <joint name="mount_8" type="fixed">
+    <parent link="frame_link" />
+    <child link="motor_8" />
+    <origin xyz="-0.1078312164 -0.1078312164 -0.1078312164" rpy="0 2.310417468 1.729451354" />
+  </joint>
+  <link name="rotor_8">
+    <inertial>
+      <mass value="0.005" />
+      <inertia ixx="3.5e-06" iyy="3.5e-06" izz="6.8e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.006" length="0.004" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.003" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.003" length="0.003" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+    <visual>
+      <origin xyz="0.01071033035 0.002507752759 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.03407832383 0.007979213324 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.05355165173 0.01253876379 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="0.0589068169 0.01379264017 0" rpy="0.18 0 0.23" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+    <visual>
+      <origin xyz="-0.007526942768 0.008021541782 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.02394936335 0.02552308749 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.03763471384 0.04010770891 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.04139818522 0.0441184798 0" rpy="0.18 0 2.324395102" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+    <visual>
+      <origin xyz="-0.003183387577 -0.01052929454 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.014 0.006 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01012896047 -0.03350230081 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.034 0.01 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01591693788 -0.05264647271 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.006 0.008 0.0013" />
+      </geometry>
+      <material name="blade" />
+    </visual>
+    <visual>
+      <origin xyz="-0.01750863167 -0.05791111998 0" rpy="0.18 0 4.418790205" />
+      <geometry>
+        <box size="0.005 0.007 0.0013" />
+      </geometry>
+      <material name="lower" />
+    </visual>
+  </link>
+  <joint name="rotor_8_joint" type="continuous">
+    <parent link="motor_8" />
+    <child link="rotor_8" />
+    <origin xyz="0 0 0.0105" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+</robot>

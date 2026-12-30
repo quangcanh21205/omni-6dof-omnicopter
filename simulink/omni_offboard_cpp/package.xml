@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>omni_offboard_cpp</name>
+  <version>0.1.0</version>
+  <description>Phase-3 C++ 6-DoF Offboard controller node (Simulink-Coder or
+  fallback cascade) driving PX4 thrust_and_torque for the Phase-1 omnicopter.</description>
+  <maintainer email="quangcanh02122005@gmail.com">Omni</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>px4_msgs</depend>
+
+  <export><build_type>ament_cmake</build_type></export>
+</package>

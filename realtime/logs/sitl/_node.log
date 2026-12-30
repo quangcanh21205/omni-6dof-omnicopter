@@ -1,0 +1,16 @@
+[INFO] [1797837108.506674711] [omni_teleop]: log /home/daoquangcanh/Documents/Omni/realtime/logs/sitl/teleop_20261221_141148.csv | joystick topic | tmax 8.0 N
+[INFO] [1797837108.512509358] [omni_teleop]: [idle] nav None arm None pad LOST odom none
+[INFO] [1797837111.517658441] [omni_teleop]: [idle] nav 4 arm 1 pad ok odom ok
+[INFO] [1797837114.517689426] [omni_teleop]: [idle] nav 4 arm 1 pad ok odom ok
+[INFO] [1797837116.317643942] [omni_teleop]: idle -> arming 
+[INFO] [1797837116.335403841] [omni_teleop]: arming -> ground armed: push left stick up to take off
+[INFO] [1797837118.309078644] [omni_teleop]: ground -> fly 
+[INFO] [1797837148.139286741] [omni_teleop]: touch-down: disarm
+[INFO] [1797837148.140036825] [omni_teleop]: fly -> idle landed
+[INFO] [1797837148.142526522] [omni_teleop]: [idle] nav 14 arm 2 pad ok odom ok
+[INFO] [1797837151.142587981] [omni_teleop]: [idle] nav 14 arm 1 pad ok odom ok
+[INFO] [1797837154.142844539] [omni_teleop]: [idle] nav 14 arm 1 pad ok odom ok
+[INFO] [1797837157.143139852] [omni_teleop]: [idle] nav 14 arm 1 pad LOST odom ok
+[INFO] [1797837160.147490131] [omni_teleop]: [idle] nav 14 arm 1 pad LOST odom ok
+[INFO] [1797837163.147529018] [omni_teleop]: [idle] nav 14 arm 1 pad LOST odom ok
+[INFO] [1797837166.152647307] [omni_teleop]: [idle] nav 14 arm 1 pad LOST odom ok

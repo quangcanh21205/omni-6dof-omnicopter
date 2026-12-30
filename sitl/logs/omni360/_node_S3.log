@@ -1,0 +1,56 @@
+[INFO] [1797787867.521666705] [offboard_6dof]: Logging to /home/daoquangcanh/Documents/Omni/sitl/omni360/../logs/omni360/S3_6dof_20261221_003107.csv (tmax=6.0 N/rotor)
+[INFO] [1797787867.522338383] [offboard_6dof]: 6-DoF controller, S3, Tend=25.0s
+[INFO] [1797787867.527629750] [offboard_6dof]: [stream] nav=None arm=None odom=n thr_z=0.00
+[INFO] [1797787868.529922965] [offboard_6dof]: [stream] nav=None arm=None odom=n thr_z=0.00
+[INFO] [1797787869.533387163] [offboard_6dof]: [arming] nav=None arm=None odom=n thr_z=0.00
+[INFO] [1797787869.827606683] [offboard_6dof]: cmd 211 -> ACCEPTED
+[INFO] [1797787870.046032758] [offboard_6dof]: cmd 176 -> ACCEPTED
+[WARN] [1797787870.048230141] [offboard_6dof]: cmd 400 -> TEMP_REJECTED
+[INFO] [1797787870.533142759] [offboard_6dof]: [arming] nav=14 arm=1 odom=y thr_z=0.00
+[INFO] [1797787870.536480445] [offboard_6dof]: cmd 176 -> ACCEPTED
+[INFO] [1797787870.539952303] [offboard_6dof]: cmd 400 -> ACCEPTED
+[INFO] [1797787870.642934912] [offboard_6dof]: ARMED + OFFBOARD -> takeoff/settle (6s)
+[INFO] [1797787871.537794955] [offboard_6dof]: [takeoff] nav=14 arm=2 odom=y thr_z=-0.34
+[INFO] [1797787872.537935617] [offboard_6dof]: [takeoff] nav=14 arm=2 odom=y thr_z=-0.37
+[INFO] [1797787873.542727659] [offboard_6dof]: [takeoff] nav=14 arm=2 odom=y thr_z=-0.37
+[INFO] [1797787874.543732030] [offboard_6dof]: [takeoff] nav=14 arm=2 odom=y thr_z=-0.37
+[INFO] [1797787875.547817240] [offboard_6dof]: [takeoff] nav=14 arm=2 odom=y thr_z=-0.37
+[INFO] [1797787876.547508723] [offboard_6dof]: [takeoff] nav=14 arm=2 odom=y thr_z=-0.37
+[INFO] [1797787876.648045678] [offboard_6dof]: settled -> running scenario (logging)
+[INFO] [1797787877.552976886] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.38
+[INFO] [1797787878.557500534] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.38
+[INFO] [1797787879.558311854] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.34
+[INFO] [1797787880.558226246] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.29
+[INFO] [1797787881.563295546] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.30
+[INFO] [1797787882.568093811] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.33
+[INFO] [1797787883.572295331] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.34
+[INFO] [1797787884.572926021] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.33
+[INFO] [1797787885.577803048] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.32
+[INFO] [1797787886.580298163] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.32
+[INFO] [1797787887.582931330] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.33
+[INFO] [1797787888.582725873] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.33
+[INFO] [1797787889.583081800] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.31
+[INFO] [1797787890.587493460] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.30
+[INFO] [1797787891.587639252] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.31
+[INFO] [1797787892.590725165] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.33
+[INFO] [1797787893.592347692] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.34
+[INFO] [1797787894.592581182] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.33
+[INFO] [1797787895.593510830] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.36
+[INFO] [1797787896.598280214] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.37
+[INFO] [1797787897.602796145] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.37
+[INFO] [1797787898.602514222] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.36
+[INFO] [1797787899.607683522] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.36
+[INFO] [1797787900.607726741] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.36
+[INFO] [1797787901.612542296] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.37
+[INFO] [1797787901.647828692] [offboard_6dof]: S3 done; disarm.
+[WARN] [1797787901.658628253] [offboard_6dof]: cmd 400 -> TEMP_REJECTED
+[INFO] [1797787902.612852469] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.36
+[INFO] [1797787903.620186426] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.36
+[INFO] [1797787904.622988061] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.36
+[INFO] [1797787905.624792415] [offboard_6dof]: [done] nav=14 arm=1 odom=y thr_z=-0.36
+[INFO] [1797787906.627390887] [offboard_6dof]: [done] nav=14 arm=1 odom=y thr_z=-0.36
+[INFO] [1797787907.627920858] [offboard_6dof]: [done] nav=14 arm=1 odom=y thr_z=-0.36
+[INFO] [1797787908.628216033] [offboard_6dof]: [done] nav=14 arm=1 odom=y thr_z=-0.36
+[INFO] [1797787909.632767672] [offboard_6dof]: [done] nav=14 arm=1 odom=y thr_z=-0.36
+[INFO] [1797787910.633040031] [offboard_6dof]: [done] nav=14 arm=1 odom=y thr_z=-0.36
+[INFO] [1797787911.639412986] [offboard_6dof]: [done] nav=14 arm=1 odom=y thr_z=-0.36

@@ -1,0 +1,9 @@
+qgc_motor,urdf,corner,thrust_should_be,result
+1,1,SAU TRAI TREN,forward + up,correct
+2,4,SAU PHAI TREN,left + up,correct
+3,2,TRUOC TRAI TREN,left + down,correct
+4,3,TRUOC PHAI TREN,forward + down,correct
+5,5,SAU TRAI DUOI,forward + down,correct
+6,8,SAU PHAI DUOI,left + down,correct
+7,6,TRUOC TRAI DUOI,left + up,correct
+8,7,TRUOC PHAI DUOI,forward + up,correct

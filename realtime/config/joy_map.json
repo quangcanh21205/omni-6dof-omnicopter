@@ -1,0 +1,59 @@
+{
+ "device": "/dev/input/js0",
+ "axis_rest": {
+  "0": 1225,
+  "1": -5162,
+  "2": -32767,
+  "3": -65,
+  "4": 1224,
+  "5": -32767,
+  "6": 0,
+  "7": 0
+ },
+ "left_up": {
+  "axis": 1,
+  "sign": -1
+ },
+ "left_right": {
+  "axis": 0,
+  "sign": 1
+ },
+ "right_up": {
+  "axis": 4,
+  "sign": -1
+ },
+ "right_right": {
+  "axis": 3,
+  "sign": 1
+ },
+ "LT": {
+  "axis": 2,
+  "sign": 1
+ },
+ "RT": {
+  "axis": 5,
+  "sign": 1
+ },
+ "A": {
+  "button": 0
+ },
+ "B": {
+  "button": 1
+ },
+ "X": {
+  "button": 2
+ },
+ "Y": {
+  "button": 3
+ },
+ "LB": {
+  "button": 4
+ },
+ "RB": {
+  "button": 5
+ },
+ "BACK": null,
+ "START": {
+  "button": 7
+ }
+}

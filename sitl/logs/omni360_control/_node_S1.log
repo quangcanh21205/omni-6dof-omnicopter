@@ -1,0 +1,99 @@
+[INFO] [1797788090.026731279] [offboard_6dof]: Logging to /home/daoquangcanh/Documents/Omni/sitl/omni360/../logs/omni360_control/S1_6dof_20261221_003450.csv (tmax=6.0 N/rotor)
+[INFO] [1797788090.027171204] [offboard_6dof]: 6-DoF controller, S1, Tend=17.0s
+[INFO] [1797788090.032520323] [offboard_6dof]: [stream] nav=None arm=None odom=n thr_z=0.00
+[INFO] [1797788091.037449769] [offboard_6dof]: [stream] nav=None arm=None odom=n thr_z=0.00
+[INFO] [1797788091.903022961] [offboard_6dof]: cmd 211 -> ACCEPTED
+[INFO] [1797788092.037868192] [offboard_6dof]: [arming] nav=4 arm=1 odom=y thr_z=0.00
+[INFO] [1797788092.054310029] [offboard_6dof]: cmd 176 -> ACCEPTED
+[WARN] [1797788092.056082772] [offboard_6dof]: cmd 400 -> TEMP_REJECTED
+[INFO] [1797788092.555872035] [offboard_6dof]: cmd 176 -> ACCEPTED
+[INFO] [1797788092.557063295] [offboard_6dof]: cmd 400 -> ACCEPTED
+[INFO] [1797788092.703174426] [offboard_6dof]: ARMED + OFFBOARD -> takeoff/settle (6s)
+[INFO] [1797788093.044073793] [offboard_6dof]: [takeoff] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788094.047586925] [offboard_6dof]: [takeoff] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788095.047926670] [offboard_6dof]: [takeoff] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788096.049105538] [offboard_6dof]: [takeoff] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788097.052837677] [offboard_6dof]: [takeoff] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788098.054701488] [offboard_6dof]: [takeoff] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788098.708024519] [offboard_6dof]: settled -> running scenario (logging)
+[INFO] [1797788099.057971385] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788100.062650691] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.77
+[INFO] [1797788101.062806377] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788102.067723494] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788103.067705190] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788104.067912736] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.77
+[INFO] [1797788105.072563926] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788106.078157460] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788107.082747716] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788108.085044932] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788109.087789473] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788110.088099724] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788111.093514430] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788112.097531664] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.77
+[INFO] [1797788113.103027297] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788114.107596591] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788115.107665397] [offboard_6dof]: [run] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788115.712631353] [offboard_6dof]: S1 done; disarm.
+[WARN] [1797788115.724207369] [offboard_6dof]: cmd 400 -> TEMP_REJECTED
+[INFO] [1797788116.112714961] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788117.112795832] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788118.118099178] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788119.119644465] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788120.122670047] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788121.122996720] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788122.127652576] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788123.132598420] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788124.133997585] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788125.137602964] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788126.137712671] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788127.137959927] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788128.142661327] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788129.149428142] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788130.154738318] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788131.158127585] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788132.163702788] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788133.168082132] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+[INFO] [1797788134.174411214] [offboard_6dof]: [done] nav=14 arm=2 odom=y thr_z=-0.76
+Traceback (most recent call last):
+  File "/home/daoquangcanh/.cache/omni_ctl/omni_offboard/offboard_6dof.py", line 264, in main
+    rclpy.spin(n)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+    executor.spin_once()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 809, in _spin_once_impl
+    raise handler.exception()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/task.py", line 309, in _execute_coroutine_step
+    result = coro.send(None)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 488, in handler
+    await call_coroutine(entity, arg)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 396, in _execute_timer
+    await await_or_execute(tmr.callback)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+    return callback(*args)
+  File "/home/daoquangcanh/.cache/omni_ctl/omni_offboard/offboard_6dof.py", line 197, in loop
+    self.pub_ocm()
+  File "/home/daoquangcanh/.cache/omni_ctl/omni_offboard/offboard_6dof.py", line 137, in pub_ocm
+    self.p_ocm.publish(m)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+    self.__publisher.publish(msg)
+rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:389
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/daoquangcanh/.cache/omni_ctl/omni_offboard/offboard_6dof.py", line 273, in <module>
+    main()
+  File "/home/daoquangcanh/.cache/omni_ctl/omni_offboard/offboard_6dof.py", line 269, in main
+    rclpy.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+    _shutdown(context=context)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+    return context.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+    self.__context.shutdown()
+rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
